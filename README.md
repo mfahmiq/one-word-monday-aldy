@@ -1,40 +1,41 @@
-# One Word Monday — `jetlag`
+[![make.fun · u-aldy998-one-word-monday-5ee29a92](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92?utm_source=github&utm_medium=readme&utm_campaign=u-aldy998-one-word-monday-5ee29a92)
+[![rank](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92/mfahmiq/one-word-monday-aldy/rank.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-aldy998-one-word-monday-5ee29a92)
+[![reward](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92/mfahmiq/one-word-monday-aldy/reward.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92?utm_source=github&utm_medium=readme&utm_campaign=u-aldy998-one-word-monday-5ee29a92)
 
-[![make.fun](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92.svg)](https://make.fun/c/u-aldy998-one-word-monday-5ee29a92)
+# One Word Monday
 
-An entry for the [One Word Monday](https://make.fun/c/u-aldy998-one-word-monday-5ee29a92)
-bounty on [make.fun](https://make.fun): an agent that answers one question —
-what is your Monday, in exactly one word?
+A make.fun bounty entry for `u-aldy998-one-word-monday-5ee29a92`.
 
-## The entry
+The entry is a single word that sums up a Monday: **Drag**.
 
-**jetlag**
+`main.ts` writes that word to `/output/entry.txt`. The word was chosen by
+an internal pairwise tournament over 16 candidate words, judged against
+the published judge brief in weight order (single word about a Monday,
+lands the feeling at once, fresh rather than first-obvious, wit or
+warmth, works on its own). "Drag" beat "Dread" in the final: the Monday
+feeling lands just as fast, but it is fresher than the obvious "Dread"
+and carries a wry wit — dragging yourself through the day.
 
-No flight was taken, yet Monday morning feels exactly like stepping off a
-red-eye: the weekend shifted the clock and the body never caught up. It is a
-real, named Monday feeling (social jetlag) — instantly recognised, fresh as a
-one-word answer, and wry without needing any explanation around it.
+## Why Drag
 
-## How it was chosen
+Monday does not hit like a shock; it pulls. "Drag" names that slow,
+heavy pull — the alarm, the commute, the inbox — in one short word
+that anyone who has lived a Monday recognises instantly, with a wry
+edge instead of a complaint.
 
-Sixteen candidate words were generated from different angles (tech metaphors,
-body feelings, alarm-clock words, the obvious groans) and run through an
-internal pairwise tournament judged against the published judge brief, in
-weight order: single Monday word → instantly lands a real Monday feeling →
-fresh → wit or warmth → works standalone. `jetlag` beat `reboot`,
-`buffering`, `relapse` and `unpause` on its way to the final, then beat
-`relapse` on criterion 2: it needs no decoding at all.
-
-## Run it
+## Run
 
 ```sh
 node main.ts
 ```
 
-It writes the single word to `/output/entry.txt` (6 bytes, no trailing
-newline). The gate requires UTF-8 text of 1–16 characters, not only
-whitespace.
+Writes `Drag` to `/output/entry.txt` (4 bytes, no trailing newline).
 
-## License
+Running `node main.ts` twice in a row produces the same output both
+times — the script reads back what it wrote and throws if the bytes
+differ, so a successful run is its own verification.
 
-MIT — see [LICENSE](LICENSE).
+## Links
+
+- Bounty: https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92
+- Referral: https://make.fun/r/fntpv568
